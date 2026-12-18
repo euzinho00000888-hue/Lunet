@@ -4026,7 +4026,7 @@ index 0000000..8e0d24c
 +}
 diff --git a/catroid/src/main/java/org/catrobat/catroid/lunet/LunetHomeFragment.java b/catroid/src/main/java/org/catrobat/catroid/lunet/LunetHomeFragment.java
 new file mode 100644
-index 0000000..8badff8
+index 0000000..b04ffde
 --- /dev/null
 +++ b/catroid/src/main/java/org/catrobat/catroid/lunet/LunetHomeFragment.java
 @@ -0,0 +1,379 @@
@@ -4129,7 +4129,7 @@ index 0000000..8badff8
 +		chips.setOrientation(LinearLayout.HORIZONTAL);
 +		chips.setPadding(0, dp(16), 0, dp(8));
 +		chips.addView(chip("＋  Novo projeto", true, v -> new NewProjectDialogFragment()
-+				.show(getParentFragmentManager(), NewProjectDialogFragment.TAG)));
++				.show(getParentFragmentManager(), "NewProjectDialogFragment")));
 +		chips.addView(chip("Importar Scratch", false, v -> startActivity(
 +				new Intent(requireContext(), LunetSb3Activity.class))));
 +		chips.addView(chip("Plugins", false, v -> startActivity(
